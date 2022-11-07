@@ -25,7 +25,7 @@ https://rubyinstaller.org/downloads/
 12. vcpkg.exe install --recurse botan zlib minizip libqrencode readline libusb --triplet x64-windows
 13. cd c:\temp\keepassxc
 14. gem install asciidoctor
-15. set path=C:\Qt\5.15.2\msvc2019_64\bin;%path%
+15. set PATH=%PATH%;C:\Qt\5.15.2\msvc2019_64\bin
 16. cmake -G "Visual Studio 17 2022" -A x64 -DCMAKE_SYSTEM_VERSION=10.0.22000.0 -DCMAKE_BUILD_TYPE=Release -DCMAKE_TOOLCHAIN_FILE=C:\temp\vcpkg\scripts\buildsystems\vcpkg.cmake -DVCPKG_TARGET_TRIPLET=x64-windows -DWITH_XC_ALL=ON
 
 If everything succeeds then c:\temp\KeePassXC.sln is produced.
